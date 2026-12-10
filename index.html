@@ -34,27 +34,27 @@
     }
     .brand { font-weight: 700; letter-spacing: .16em; }
     nav { display: flex; gap: 26px; color: var(--muted); }
-    .hero { padding: clamp(76px, 12vw, 150px) 0 100px; }
+    .hero { padding: clamp(76px, 12vw, 20px) 0 30px; }
     .eyebrow, .section-kicker {
       color: var(--accent); font-size: 10px; letter-spacing: .2em;
       text-transform: uppercase; font-weight: 700;
     }
     h1 {
       font: 400 clamp(54px, 9vw, 112px)/.98 var(--serif);
-      letter-spacing: -.055em; max-width: 900px; margin: 24px 0;
+      letter-spacing: -.055em; max-width: 900px; margin: 30px 0;
     }
     h1 em { color: var(--accent); font-weight: 400; }
     .hero-bottom {
       display: flex; justify-content: space-between; align-items: end;
-      gap: 36px; margin-top: 55px;
+      gap: 36px; margin-top: 4px;
     }
-    .intro { max-width: 540px; color: #55564f; font-size: 16px; }
-    .hero-meta { min-width: 210px; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-    .hero-meta span { display: block; color: var(--ink); margin-top: 7px; letter-spacing: .02em; text-transform: none; font-size: 13px; }
-    .section { padding: 86px 0; border-top: 1px solid var(--line); }
+    .intro { max-width: 560px; color: #55564f; font-size: 16px; }
+    .hero-meta { min-width: 210px; font-size: 11px; letter-spacing: .1em;  text-transform: uppercase; color: var(--muted); }
+    .hero-meta span { display: block; color: var(--ink); margin-top: 12px; margin-bottom: 18px; letter-spacing: .03em; text-transform: none; font-size: 13px; }
+    .section { padding: 56px 0; border-top: 1px solid var(--line); }
     .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; margin-bottom: 38px; }
     h2 { font: 400 clamp(34px, 5vw, 56px)/1.05 var(--serif); letter-spacing: -.035em; margin: 10px 0 0; }
-    .section-note { color: var(--muted); font-size: 12px; max-width: 270px; }
+    .section-note { color: var(--muted); font-size: 12px; max-width: 670px; }
     .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 34px 24px; }
     .project { min-width: 0; }
     .visual {
@@ -82,20 +82,20 @@
     .number { color: var(--accent); font-size: 11px; letter-spacing: .12em; }
     .approach { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; }
     .approach-copy { max-width: 390px; color: #5e5d55; }
-    .steps { border-top: 1px solid var(--line); }
+    .steps {  margin-left: 20px; }
     .step {
-      display: grid; grid-template-columns: 48px 1fr; gap: 18px;
-      padding: 17px 0; border-bottom: 1px solid var(--line);
+      display: grid; grid-template-columns: 40px 1fr; gap: 18px;
+      padding: 15px 0;
     }
     .step-num { color: var(--accent); font: 16px var(--serif); }
     .step strong { display: block; font: 400 23px var(--serif); }
     .step span { color: var(--muted); font-size: 12px; }
-    .facts { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .fact { padding: 27px 24px 27px 0; }
-    .fact + .fact { border-left: 1px solid var(--line); padding-left: 24px; }
+    .facts { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .fact { padding: 27px 25px 27px 0; }
+    .fact + .fact { border-left: 2px solid var(--line); padding-left: 24px; }
     .fact b { display: block; font: 400 clamp(34px, 5vw, 52px)/1 var(--serif); }
     .fact span { display: block; margin-top: 9px; color: var(--muted); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
-    .experience { display: grid; grid-template-columns: 1fr; gap: 0; border-top: 1px solid var(--line); }
+    .experience { display: grid; grid-template-columns: 1fr; gap: 0; }
     .experience-item { display: grid; grid-template-columns: 190px 1fr; gap: 42px; padding: 30px 0; border-bottom: 1px solid var(--line); }
     .experience-date { color: var(--muted); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; padding-top: 8px; }
     .experience h3 { font: 400 29px/1.15 var(--serif); margin: 0 0 6px; }
@@ -103,7 +103,7 @@
     .experience p { color: #5e5d55; font-size: 14px; max-width: 760px; margin: 13px 0 0; }
     .experience .tags { margin-top: 18px; }
     .experience-tools { padding-top: 30px; }
-    .experience-tools h3 { font-size: 23px; }
+    .experience-tools h3 { font: 500 23px/1.5 var(--serif); margin: 0 0 6px; }
     .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
     .tag { border: 1px solid var(--line); padding: 8px 12px; border-radius: 99px; color: #5d5b53; font-size: 11px; }
     .contact {
@@ -149,43 +149,45 @@
     <main id="top">
       <section class="hero">
         <div class="eyebrow">Digital project management · Portfolio</div>
-        <h1>Turning complexity<br>into <em>delivery.</em></h1>
+        <h1>Where ideas<br>meet <em>execution.</em></h1>
         <div class="hero-bottom">
           <p class="intro">
-            I’m a Digital Project Manager experienced in coordinating regional digital content
-            and e-commerce projects across European markets. I bring people, processes and
-            deliverables together — from the initial brief to final delivery.
+            I’m a digital professional with experience in coordinating regional campaigns, 
+            content and e-commerce projects across European markets. I connect people, 
+            ideas and strategy to turn business objectives into meaningful digital experiences — bringing clarity,
+             structure and momentum to every stage of the process.
           </p>
           <div class="hero-meta">
             Based in
-            <span>Bucharest, Romania</span>
+            <span >Bucharest, Romania</span>
             Focus
-            <span>Digital content · E-commerce · Regional projects</span>
+            <span >Digital content · E-commerce · Regional projects</span>
           </div>
         </div>
       </section>
 
       <section class="section" id="work">
         <div class="section-head">
-          <div><div class="section-kicker">01 / Selected work</div><h2>Projects & deliverables</h2></div>
-          <p class="section-note">A selection of digital formats and content deliverables I have coordinated across markets and retail partners.</p>
+          <div><div class="section-kicker">01 / Selected work</div><h2>Projects & deliverables</h2> 
+          <div><p class="section-note">A selection of digital formats and content deliverables I have coordinated to adapt across markets and retail partners.</p></div>
+        </div>
         </div>
         <div class="project-grid">
           <article class="project">
             <div class="visual has-image"><img class="project-image" src="PDP.png" alt="E-commerce product detail page example"></div>
-            <div class="project-info"><div><h3>E-commerce & PDP</h3><p>Retailer product pages · Product content</p></div><span class="number">01</span></div>
+            <div class="project-info"><div><h3>E-commerce & PDP</h3><p>Retailer product pages · Product content</p></div></div>
           </article>
           <article class="project">
             <div class="visual has-image"><img class="project-image" src="banners.png" alt="Digital campaign and banner creative examples"></div>
-            <div class="project-info"><div><h3>Digital campaigns</h3><p>Campaign assets · Display banners</p></div><span class="number">02</span></div>
+            <div class="project-info"><div><h3>Digital campaigns</h3><p>Campaign assets · Display banners</p></div></div>
           </article>
           <article class="project">
             <div class="visual has-image"><img class="project-image" src="email.png" alt="Email campaigns"></div>
-            <div class="project-info"><div><h3>Newsletters &amp; landing pages</h3><p>Email campaigns · Landing page content</p></div><span class="number">03</span></div>
+            <div class="project-info"><div><h3>Newsletters &amp; landing pages</h3><p>Email campaigns · Landing page content</p></div></div>
           </article>
           <article class="project">
             <div class="visual has-image"><img class="project-image" src="regional.png" alt="Regional content"></div>
-            <div class="project-info"><div><h3>Regional content</h3><p>European markets · Retail partners</p></div><span class="number">04</span></div>
+            <div class="project-info"><div><h3>Regional content</h3><p>European markets · Retail partners</p></div></div>
           </article>
         </div>
       </section>
@@ -198,11 +200,11 @@
             <p class="approach-copy">My role is to keep projects moving: align stakeholders, coordinate specialist teams, manage priorities and feedback, and make sure the final deliverables meet the agreed requirements.</p>
           </div>
           <div class="steps">
-            <div class="step"><div class="step-num">01</div><div><strong>Understand the brief</strong><span>Clarify scope, requirements, deliverables and expectations.</span></div></div>
-            <div class="step"><div class="step-num">02</div><div><strong>Plan & prioritise</strong><span>Coordinate timelines, tasks, dependencies and changing priorities.</span></div></div>
-            <div class="step"><div class="step-num">03</div><div><strong>Align specialist teams</strong><span>Bring together Design, Brand Content, Product Copy, Transcreation, Syndication and QA, while keeping Marketing stakeholders aligned.</span></div></div>
-            <div class="step"><div class="step-num">04</div><div><strong>Manage feedback & QA</strong><span>Address amends, blockers, delays and quality-related issues.</span></div></div>
-            <div class="step"><div class="step-num">05</div><div><strong>Deliver</strong><span>Track progress through final approval and delivery.</span></div></div>
+            <div class="step"><div class="step-num">1.</div><div><strong>Understand the brief</strong><span>Clarify scope, requirements, deliverables and expectations.</span></div></div>
+            <div class="step"><div class="step-num">2.</div><div><strong>Plan & prioritise</strong><span>Coordinate timelines, tasks, dependencies and changing priorities.</span></div></div>
+            <div class="step"><div class="step-num">3.</div><div><strong>Align specialist teams</strong><span>Bring together Design, Brand Content, Product Copy, Transcreation, Syndication and QA, while keeping Marketing stakeholders aligned.</span></div></div>
+            <div class="step"><div class="step-num">4.</div><div><strong>Manage feedback & QA</strong><span>Address amends, blockers, delays and quality-related issues.</span></div></div>
+            <div class="step"><div class="step-num">5.</div><div><strong>Deliver</strong><span>Track progress through final approval and delivery.</span></div></div>
           </div>
         </div>
       </section>
@@ -210,7 +212,6 @@
       <section class="section">
         <div class="section-head">
           <div><div class="section-kicker">03 / Project scope</div><h2>Working at regional scale</h2></div>
-          <p class="section-note">A snapshot of the project environment I have worked in.</p>
         </div>
         <div class="facts">
           <div class="fact"><b>10+</b><span>Concurrent projects</span></div>
@@ -228,13 +229,13 @@
             <div class="experience-date">Current role</div>
             <div>
               <h3>McCann · L’Oréal account</h3>
-              <div class="role">Digital Content Project Manager</div>
+              <div class="role">Project Manager - Digital & Content</div>
               <p>Coordinate end-to-end digital content projects across multiple European markets and retail partners, including e-commerce product detail pages, digital campaigns, banners, newsletters and regional content adaptations.</p>
               <p>Work cross-functionally with Design, QA, Brand Content, Marketing stakeholders, Transcreation, Syndication and Product Copy teams. Manage timelines, priorities, feedback rounds, scope changes, dependencies and delivery workflows across concurrent projects.</p>
             </div>
           </article>
           <article class="experience-item">
-            <div class="experience-date">2024 – 2026</div>
+            <div class="experience-date">2024 – 2025</div>
             <div>
               <h3>ZonkWave</h3>
               <div class="role">Project Manager · Software Development</div>
@@ -252,7 +253,7 @@
             </div>
           </article>
         </div>
-        <div class="experience-tools">
+        <div class="experience" style="margin-top: 30px;">
           <h3>Tools & platforms</h3>
           <div class="role">Project management & collaboration</div>
           <div class="tags">
@@ -275,7 +276,7 @@
     </main>
   </div>
   <section> 
-    
+
   </section>
   <section class="contact" id="contact">
     <div class="wrap">
